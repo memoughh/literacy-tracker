@@ -182,7 +182,7 @@ function renderLessonCards() {
         <div class="lesson-icon" aria-hidden="true">${lesson.icon}</div>
         <h3>${lesson.title}</h3>
         <p>${lesson.description}</p>
-        <button class="button ${isDone ? "button-quiet" : "button-primary"}" type="button" data-lesson="${lesson.id}">${isDone ? "Practise again" : "Start lesson"}</button>
+        <button class="button ${isDone ? "button-quiet" : "button-primary"}" type="button" data-lesson="${lesson.id}">${isDone ? "Try again" : "Start lesson"}</button>
       </article>`;
   }).join("");
 
