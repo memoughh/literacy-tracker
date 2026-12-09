@@ -1,28 +1,17 @@
-# Everyday Skills — Adult Functional Literacy Trainer
+# Adult Functional Literacy Trainer
 
-A small, editable website made with plain HTML, CSS, and JavaScript.
+**Website Description:**
+Literacy trainer is a functional literacy training website designed for adults. It helps learners improve their reading and understanding of everyday documents and develop practical skills for daily life, travel, and work.
 
-## Run it
-1. Keep `index.html`, `styles.css`, and `script.js` in the same folder.
-2. Open `index.html` in a modern web browser.
-3. No installation, server, or internet connection is required.
+The website includes five interactive lessons about medicine labels, bus schedules, metro schedules, job applications, and everyday notices. Each lesson includes a sample document and three questions. Learners receive automatic scores and can track their progress, completed lessons, and best results.
 
-## Edit the content
-Open `script.js` in a text editor. Near the top, find the `LESSONS` array.
-Each lesson includes:
-- `id`: unique short identifier
-- `title`, `category`, `icon`, `description`
-- `document`: HTML shown to the learner
-- `reminder`: note shown below the document
-- `questions`: exactly three multiple-choice questions
-
-For each question, `answer` is the correct option's position, starting at 0.
-For example, `answer: 0` means the first option is correct.
-
-Edit the appearance in `styles.css`. Edit page structure and headings in `index.html`.
-
-## Progress and privacy
-Lesson completion, attempts, and best score are stored in the browser's localStorage on the current device. There is no account, server, or data upload. Clearing browser data may remove progress.
-
-## Important content note
-The medicine label is fictional and for reading practice only. It must not be used to make real medication decisions. The transport schedules and other sample documents are fictional too.
+## Five Easy Edits
+1. Change font: Replace Arial with Trebuchet MS.
+2. Change colors: Change the main green theme to blue.
+3. Change website title: Rename it to "Literacy trainer".
+4. Change welcome message: Replace the homepage heading by "Learn something useful every day."
+5. Change button text: Replace "Practice again" with "Try again".
+## Three New Features
+1. Lesson Search: Add a search bar to help learners find lessons quickly.
+2. Learning Tips: Add a section with helpful reading and learning advice.
+3. Completion Certificate: Display a congratulatory message and allow learners to print a certificate after completing all five lessons.
