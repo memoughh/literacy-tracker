@@ -259,3 +259,13 @@ document.getElementById("reset-progress").addEventListener("click", () => {
 
 renderDashboard();
 renderLessonCards();
+
+document.getElementById("lesson-search").oninput = function() {
+  document.querySelectorAll(".lesson-card").forEach(card => {
+    card.hidden = !card.textContent.toLowerCase()
+      .includes(this.value.toLowerCase());
+  });
+};
+
+document.getElementById("certificate").hidden =
+  completed !== LESSONS.length;

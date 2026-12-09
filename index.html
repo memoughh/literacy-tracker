@@ -53,12 +53,20 @@
         <article class="stat-card"><span class="stat-number" id="best-stat">—</span><span>Best score</span></article>
       </div>
     </section>
-
+    <section id="certificate" hidden>
+      <h2>Congratulations!</h2>
+      <p>You have completed all five lessons.</p>
+      <p>You are making progress in everyday reading skills!</p>
+      <button onclick="window.print()">
+        Print my certificate
+      </button>
+    </section>
     <section class="lessons-section" id="lessons" aria-labelledby="lessons-title">
       <div class="section-heading">
         <div><p class="eyebrow">PRACTICAL LESSONS</p><h2 id="lessons-title">Choose what to practise</h2></div>
         <p class="section-intro">Each lesson includes a real-life style example and three questions.</p>
       </div>
+      <input type="text" id="lesson-search" placeholder="Search for a lesson.." aria-label="Search lessons">
       <div class="lesson-grid" id="lesson-list"></div>
     </section>
 
@@ -83,7 +91,19 @@
         </article>
       </div>
     </section>
+    <section class="about-section" id="tips">
+      <div>
+        <p class="eyebrow">LEARNING SUPPORT</p>
+        <h2>Tips for learning</h2>
+      </div>
 
+      <div>
+        <p>1. Read the document slowly.</p>
+        <p>2. Look for important dates and numbers.</p>
+        <p>3. Read the questions carefully.</p>
+        <p>4. Try again if you make a mistake.</p>
+      </div>
+    </section>
     <section class="about-section" id="about">
       <div><p class="eyebrow">ABOUT THIS TRAINER</p><h2>Useful reading for daily life</h2></div>
       <p>This learning tool uses sample documents to help adults practise reading and understanding information they may meet at home, while travelling, or at work. It is a practice resource, not a replacement for professional advice or official documents.</p>
