@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A practical reading and everyday-skills trainer for adults.">
+  <title>Everyday Skills | Literacy Trainer</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to lesson content</a>
+  <header class="site-header">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">ES</div>
+      <div><strong>Everyday Skills</strong><span>Practical reading practice</span></div>
+    </div>
+    <nav aria-label="Main navigation">
+      <a href="#dashboard">My progress</a>
+      <a href="#lessons">Lessons</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">LEARN AT YOUR OWN PACE</p>
+        <h1>Build skills for everyday life.</h1>
+        <p>Practice reading useful information, understanding forms, and making confident everyday decisions. Choose a lesson, read carefully, and answer three questions.</p>
+        <a class="button button-primary" href="#lessons">Choose a lesson</a>
+      </div>
+      <aside class="hero-note">
+        <span class="note-icon" aria-hidden="true">✓</span>
+        <h2>Small steps count</h2>
+        <p>Your progress is saved on this device, so you can return whenever you are ready.</p>
+      </aside>
+    </section>
+
+    <section class="progress-section" id="dashboard" aria-labelledby="progress-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">YOUR LEARNING</p><h2 id="progress-title">My progress</h2></div>
+        <button class="button button-quiet" id="reset-progress" type="button">Reset progress</button>
+      </div>
+      <div class="progress-card">
+        <div class="progress-topline"><strong id="progress-count">0 of 5 lessons completed</strong><span id="progress-percent">0%</span></div>
+        <div class="progress-track" role="progressbar" aria-label="Lessons completed" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0" id="progress-bar"><div id="progress-fill"></div></div>
+        <p id="progress-message">Choose a lesson below to get started.</p>
+      </div>
+      <div class="stats-grid">
+        <article class="stat-card"><span class="stat-number" id="completed-stat">0</span><span>Lessons completed</span></article>
+        <article class="stat-card"><span class="stat-number" id="attempts-stat">0</span><span>Practice attempts</span></article>
+        <article class="stat-card"><span class="stat-number" id="best-stat">—</span><span>Best score</span></article>
+      </div>
+    </section>
+
+    <section class="lessons-section" id="lessons" aria-labelledby="lessons-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">PRACTICAL LESSONS</p><h2 id="lessons-title">Choose what to practise</h2></div>
+        <p class="section-intro">Each lesson includes a real-life style example and three questions.</p>
+      </div>
+      <div class="lesson-grid" id="lesson-list"></div>
+    </section>
+
+    <section class="lesson-workspace" id="workspace" hidden aria-live="polite">
+      <div class="workspace-heading">
+        <div><p class="eyebrow" id="lesson-category">PRACTICE</p><h2 id="lesson-title">Lesson title</h2></div>
+        <button class="button button-quiet" id="close-lesson" type="button">Close lesson</button>
+      </div>
+      <div class="workspace-grid">
+        <article class="reading-panel">
+          <div class="reading-panel-header"><span class="document-label">READ THIS DOCUMENT</span><span class="reading-time" id="reading-time">About 2 min</span></div>
+          <div id="lesson-document" class="document-content"></div>
+          <p class="document-reminder" id="document-reminder"></p>
+        </article>
+        <article class="quiz-panel">
+          <div class="quiz-heading"><p class="eyebrow">CHECK YOUR UNDERSTANDING</p><h3>Answer 3 questions</h3><p>Choose one answer for each question, then check your answers.</p></div>
+          <form id="quiz-form">
+            <div id="question-list"></div>
+            <button class="button button-primary submit-button" type="submit">Check my answers</button>
+          </form>
+          <div id="quiz-result" class="quiz-result" role="status" hidden></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div><p class="eyebrow">ABOUT THIS TRAINER</p><h2>Useful reading for daily life</h2></div>
+      <p>This learning tool uses sample documents to help adults practise reading and understanding information they may meet at home, while travelling, or at work. It is a practice resource, not a replacement for professional advice or official documents.</p>
+    </section>
+  </main>
+
+  <footer><span>Everyday Skills</span><span>Practice at your own pace.</span></footer>
+</body>
+</html>
